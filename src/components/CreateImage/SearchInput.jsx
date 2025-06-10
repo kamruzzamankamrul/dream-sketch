@@ -51,7 +51,7 @@ export default function SearchInput() {
     };
 
     recognitionRef.current = recognition;
-  }, [language]);
+  }, [language, settings]);
 
   const toggleListening = () => {
     if (!recognitionRef.current) return;

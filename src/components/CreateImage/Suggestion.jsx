@@ -38,7 +38,7 @@ export default function Suggestion() {
   const isActiveRatio = (w, h) => settings.width === w && settings.height === h;
 
   return (
-    <div className="border border-zinc-700/70 mb-6 rounded-lg p-4">
+    <div className="border border-zinc-700/70 mb-6 rounded-2xl p-4">
       <div className="flex items-center justify-between mb-4">
         <h4 className="font-medium">Advanced Settings</h4>
       </div>
@@ -48,7 +48,7 @@ export default function Suggestion() {
         <div>
           <label
             htmlFor="model"
-            className="block text-sm font-medium text-zinc-700 mb-1"
+            className="block text-sm font-medium text-zinc-500 mb-1"
           >
             Model
           </label>
@@ -81,7 +81,7 @@ export default function Suggestion() {
         <div>
           <label
             htmlFor="seed"
-            className="block text-sm font-medium text-zinc-700 mb-1"
+            className="block text-sm font-medium text-zinc-500 mb-1"
           >
             Seed (for reproducible results)
           </label>
@@ -98,7 +98,7 @@ export default function Suggestion() {
         <div>
           <label
             htmlFor="width"
-            className="block text-sm font-medium text-zinc-700 mb-1"
+            className="block text-sm font-medium text-zinc-500 mb-1"
           >
             Width
           </label>
@@ -117,7 +117,7 @@ export default function Suggestion() {
         <div>
           <label
             htmlFor="height"
-            className="block text-sm font-medium text-zinc-700 mb-1"
+            className="block text-sm font-medium text-zinc-500 mb-1"
           >
             Height
           </label>
@@ -134,7 +134,7 @@ export default function Suggestion() {
 
         {/* Aspect Ratio Presets */}
         <div>
-          <label className="block text-sm font-medium text-zinc-700 mb-1">
+          <label className="block text-sm font-medium text-zinc-500 mb-1">
             Aspect Ratio Presets
           </label>
           <div className="flex flex-wrap gap-2">

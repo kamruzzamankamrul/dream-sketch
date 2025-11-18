@@ -84,7 +84,7 @@ View images in a **fullscreen modal** for a better browsing experience.
 **Clone the repository:**
 
 ```bash
-git clone https://github.com/kamruzzamankamrul/ai-image-generator.git
+git clone https://github.com/kamruzzamankamrul/dream-Sketch.git
 ```
 
 **Run the following command in your terminal:**

@@ -1,6 +1,7 @@
 import React, { useContext, useState, useEffect } from "react";
 import { ImageContext } from "../../context";
 import { ImSpinner9 } from "react-icons/im";
+import { GrGallery } from "react-icons/gr";
 import { toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { HiOutlineQueueList } from "react-icons/hi2";
@@ -60,8 +61,11 @@ export default function ImagePresets() {
       {lightboxImg && (
         <Lightbox img={lightboxImg} onClose={() => setLightboxImg(null)} />
       )}
+      <div className="flex items-center mb-4 gap-2">
+        <GrGallery className="text-red-400 " />
 
-      <h3 className="text-zinc-200 mb-4 font-bold text-lg">Result</h3>
+        <h3 className="text-zinc-200 font-bold text-lg">Generated Images</h3>
+      </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4">
         {imageUrl.map((imgData) => {
